@@ -1,0 +1,651 @@
+1
+00:00:00,600 --> 00:00:06,300
+Am 17. Dezember bekam eine Firma in der indischen Stadt Pune eine SMS von ihrer Bank.
+
+2
+00:00:06,660 --> 00:00:09,867
+450.000 Rupien (₹4,5 Lakh) hatten gerade ihr Konto verlassen.
+
+3
+00:00:09,867 --> 00:00:11,924
+Niemand in der Firma hatte sie überwiesen.
+
+4
+00:00:12,284 --> 00:00:13,482
+Sie schrieben der Bank.
+
+5
+00:00:13,482 --> 00:00:15,252
+Die Techniker der Bank machten sich auf die Suche.
+
+6
+00:00:15,252 --> 00:00:18,897
+Und die kleine Überweisung entpuppte sich als Ende eines sehr langen Fadens.
+
+7
+00:00:19,257 --> 00:00:23,736
+In vier Tagen hatten mehr als 1.100 Überweisungen die Bank of Maharashtra verlassen,
+
+8
+00:00:23,736 --> 00:00:25,818
+eine der staatlichen Banken Indiens.
+
+9
+00:00:26,178 --> 00:00:28,603
+925 Millionen Rupien (₹92,54 Crore).
+
+10
+00:00:28,603 --> 00:00:29,887
+Rund 10 Millionen Dollar.
+
+11
+00:00:29,887 --> 00:00:32,669
+Verschickt an Konten bei 57 verschiedenen Banken.
+
+12
+00:00:33,029 --> 00:00:36,463
+Unter den geplünderten Konten: ein staatlicher Fonds für Landstraßen
+
+13
+00:00:36,463 --> 00:00:37,795
+und Indiens Cricket-Verband.
+
+14
+00:00:38,155 --> 00:00:39,799
+Niemand hat auf einen bösen Link geklickt.
+
+15
+00:00:39,799 --> 00:00:41,569
+Niemand hat ein Passwort verraten.
+
+16
+00:00:41,569 --> 00:00:44,730
+Wie kam das Geld also raus, und wohin ging es?
+
+17
+00:00:49,980 --> 00:00:52,851
+Die Bank of Maharashtra gibt es seit 1935.
+
+18
+00:00:52,851 --> 00:00:56,700
+Ihr Hauptsitz ist in Pune, und sie gehört dem indischen Staat.
+
+19
+00:00:57,060 --> 00:01:00,792
+Große Firmen und Behörden zahlen Leute nicht einzeln.
+
+20
+00:01:00,792 --> 00:01:03,280
+Sie laden eine ganze Liste hoch, und die Bank überweist.
+
+21
+00:01:03,640 --> 00:01:06,639
+Bei der Bank of Maharashtra heißt dieser Dienst MahaPay.
+
+22
+00:01:06,999 --> 00:01:09,657
+Und weil ein einziger Upload Millionen bewegen kann,
+
+23
+00:01:09,657 --> 00:01:12,026
+ist er geschützt wie eine Tür mit zwei Schlüsseln.
+
+24
+00:01:12,386 --> 00:01:14,889
+Der erste Schlüssel ist eine Person, der sogenannte Maker.
+
+25
+00:01:14,889 --> 00:01:16,694
+Der Maker bereitet die Zahlung vor.
+
+26
+00:01:17,054 --> 00:01:19,659
+Der zweite Schlüssel ist eine andere Person, der Checker.
+
+27
+00:01:19,659 --> 00:01:20,909
+Der Checker gibt sie frei.
+
+28
+00:01:21,269 --> 00:01:22,968
+Eine Person kann nie beides tun.
+
+29
+00:01:22,968 --> 00:01:24,316
+Genau darum geht es.
+
+30
+00:01:24,676 --> 00:01:26,825
+Und dazu kommt ein Einmalpasswort,
+
+31
+00:01:26,825 --> 00:01:29,888
+geschickt an das Handy des Kunden, bevor irgendetwas rausgeht.
+
+32
+00:01:30,248 --> 00:01:31,533
+Zwei Menschen und ein Code.
+
+33
+00:01:31,533 --> 00:01:33,109
+Jahrelang reichte das.
+
+34
+00:01:35,609 --> 00:01:40,139
+Am Montag, dem 14. Dezember, ging die erste unerlaubte Zahlung raus.
+
+35
+00:01:40,499 --> 00:01:44,102
+Laut Polizei waren die Angreifer in die eigenen Systeme der Bank eingedrungen.
+
+36
+00:01:44,462 --> 00:01:46,237
+Nicht in das Handy eines Kunden.
+
+37
+00:01:46,237 --> 00:01:49,027
+Nicht in den Laptop eines Kunden. In die Bank.
+
+38
+00:01:49,387 --> 00:01:52,972
+Laut den vorläufigen Ermittlungen, über die die indische Presse berichtete,
+
+39
+00:01:52,972 --> 00:01:55,212
+änderten sie, wer was freigeben durfte.
+
+40
+00:01:55,572 --> 00:01:58,909
+Eine einzige Identität, so der Vorwurf, hielt am Ende beide Schlüssel.
+
+41
+00:01:59,269 --> 00:02:04,525
+Die Ermittler fanden einen Benutzernamen, den niemand erklären konnte.
+
+42
+00:02:04,525 --> 00:02:06,509
+Fünf Buchstaben. TMPOS.
+
+43
+00:02:06,869 --> 00:02:08,244
+Und die Einmalpasswörter?
+
+44
+00:02:08,244 --> 00:02:10,433
+Laut Polizei wurde auch dieser Schritt manipuliert.
+
+45
+00:02:10,433 --> 00:02:14,506
+Die Zahlungen gingen durch, ohne dass die echten Kontoinhaber sie je bestätigten.
+
+46
+00:02:14,866 --> 00:02:17,672
+Vier Tage lang schickte die Bank also Geld raus,
+
+47
+00:02:17,672 --> 00:02:19,504
+und jede Prüfung, die sie machte, sagte Ja.
+
+48
+00:02:19,864 --> 00:02:23,958
+Überweisung um Überweisung. 1.113 Stück.
+
+49
+00:02:24,318 --> 00:02:25,537
+Nicht eine große Überweisung.
+
+50
+00:02:25,537 --> 00:02:29,079
+Hunderte und Aberhunderte kleinere, verteilt auf vier Tage.
+
+51
+00:02:29,439 --> 00:02:35,090
+Das meiste kam von einem einzigen Konto: einem Fonds der Regierung von Maharashtra, der Straßen in Dörfern bezahlt.
+
+52
+00:02:35,090 --> 00:02:37,397
+Rund 860 Millionen Rupien (₹86,14 Crore).
+
+53
+00:02:37,757 --> 00:02:42,037
+Weitere 39 Millionen (₹3,92 Crore) kamen von einem Konto des BCCI,
+
+54
+00:02:42,037 --> 00:02:44,092
+der Organisation, die Cricket in Indien leitet.
+
+55
+00:02:44,452 --> 00:02:47,211
+Wie die Angreifer zuerst hineinkamen, ist noch unbekannt.
+
+56
+00:02:47,571 --> 00:02:50,362
+Und vier Tage lang merkte niemand in der Bank etwas.
+
+57
+00:02:52,862 --> 00:02:55,168
+Es war nicht die Überwachung der Bank, die es bemerkte.
+
+58
+00:02:55,168 --> 00:02:56,090
+Es war ein Kunde.
+
+59
+00:02:56,450 --> 00:02:59,616
+Eine Firma in Pune mit eingeschalteten SMS-Benachrichtigungen
+
+60
+00:02:59,616 --> 00:03:02,782
+sah am 17. Dezember eine Abbuchung, die sie nicht kannte.
+
+61
+00:03:03,142 --> 00:03:05,659
+Sie schrieb der Bank: Diese Zahlung haben wir nie gemacht.
+
+62
+00:03:06,019 --> 00:03:08,448
+Das Software-Team der Bank öffnete MahaPay.
+
+63
+00:03:08,448 --> 00:03:09,663
+Und fand die Spur.
+
+64
+00:03:10,023 --> 00:03:12,326
+Am 18. Dezember ging die Bank zur Polizei.
+
+65
+00:03:12,326 --> 00:03:14,629
+Am 19. Dezember informierte sie die Börsen.
+
+66
+00:03:14,989 --> 00:03:17,463
+Diese erste Mitteilung sagte nicht, wie viel fehlte.
+
+67
+00:03:17,463 --> 00:03:20,147
+Sie sagte, die Auswirkungen seien voraussichtlich nicht wesentlich.
+
+68
+00:03:20,507 --> 00:03:24,072
+Am nächsten Handelstag fiel die Aktie der Bank um etwa 6 %.
+
+69
+00:03:24,432 --> 00:03:27,672
+Am 20. Dezember veröffentlichte der Cricket-Verband eine eigene Erklärung.
+
+70
+00:03:27,672 --> 00:03:29,509
+Die Bank hatte jede Rupie zurückgezahlt.
+
+71
+00:03:29,509 --> 00:03:30,967
+Der Verband hatte nichts verloren.
+
+72
+00:03:31,327 --> 00:03:34,432
+Er fügte hinzu, der Angriff habe die Systeme der Bank getroffen,
+
+73
+00:03:34,432 --> 00:03:37,169
+nicht seine eigenen Kontrollen, die zwei Unterschriften verlangen.
+
+74
+00:03:37,529 --> 00:03:39,451
+Auch der Straßenfonds wurde wieder aufgefüllt.
+
+75
+00:03:39,451 --> 00:03:43,174
+Rund 860 Millionen Rupien (₹86,14 Crore), von der Bank zurückgezahlt.
+
+76
+00:03:43,534 --> 00:03:45,245
+Die Kunden wurden also entschädigt.
+
+77
+00:03:45,245 --> 00:03:48,097
+Was bedeutet: Das Geld, das jetzt fehlt, gehört der Bank.
+
+78
+00:03:48,457 --> 00:03:50,001
+Und dieses Geld war schon unterwegs.
+
+79
+00:03:52,501 --> 00:03:54,971
+Die Überweisungen gingen nicht auf ein einziges Konto.
+
+80
+00:03:54,971 --> 00:03:57,125
+Sie gingen an Konten bei 57 Banken.
+
+81
+00:03:57,485 --> 00:04:01,636
+Viele davon, sagt die Polizei, sind sogenannte Geldesel-Konten.
+
+82
+00:04:01,996 --> 00:04:04,421
+Ein Geldesel-Konto ist ein vermietetes Bankkonto.
+
+83
+00:04:04,421 --> 00:04:05,965
+Der Inhaber bekommt eine Provision.
+
+84
+00:04:05,965 --> 00:04:07,894
+Jemand anderes nutzt es, um Geld zu verschieben.
+
+85
+00:04:08,254 --> 00:04:12,750
+Die Ermittler haben inzwischen mehr als 71.000 Konten markiert.
+
+86
+00:04:12,750 --> 00:04:14,564
+Über 35.000 sind eingefroren.
+
+87
+00:04:14,924 --> 00:04:17,586
+Die ersten sechs Festgehaltenen hatten laut Polizei
+
+88
+00:04:17,586 --> 00:04:20,750
+zusammen mehr als 100 Millionen Rupien (₹10 Crore) erhalten.
+
+89
+00:04:21,110 --> 00:04:23,725
+Aber viel von dem Geld blieb nicht lange digital.
+
+90
+00:04:24,085 --> 00:04:28,986
+Punes Polizeichef sagt, rund 510 Millionen Rupien (₹51 Crore) seien bar abgehoben worden.
+
+91
+00:04:28,986 --> 00:04:30,548
+Mehr als die Hälfte von allem.
+
+92
+00:04:30,908 --> 00:04:34,693
+Und sobald Bargeld eine Filiale verlässt, wird es viel schwerer, ihm zu folgen.
+
+93
+00:04:35,053 --> 00:04:38,284
+In 13 Bundesstaaten. Maharashtra. Kerala.
+
+94
+00:04:38,284 --> 00:04:40,494
+Karnataka. Delhi. Gujarat.
+
+95
+00:04:40,854 --> 00:04:43,002
+Geldautomaten haben Tageslimits.
+
+96
+00:04:43,002 --> 00:04:45,284
+Also kam das meiste, rund 450 Millionen,
+
+97
+00:04:45,284 --> 00:04:49,378
+am Schalter raus, mit Schecks und Auszahlungsbelegen.
+
+98
+00:04:49,738 --> 00:04:52,006
+Gewöhnliche Filialen. Gewöhnliche Formulare.
+
+99
+00:04:52,006 --> 00:04:53,874
+Echte Namen auf echten Konten.
+
+100
+00:04:54,234 --> 00:04:57,506
+Ein Teil des Rests, sagen die Ermittler, wurde in Krypto umgewandelt.
+
+101
+00:04:57,506 --> 00:05:00,014
+Sie verfolgen Wallets und Börsenkonten.
+
+102
+00:05:00,374 --> 00:05:03,705
+Bisher eingefroren: rund 210 Millionen Rupien (₹21 Crore).
+
+103
+00:05:04,065 --> 00:05:05,869
+Also ist etwa ein Viertel gestoppt.
+
+104
+00:05:05,869 --> 00:05:07,165
+Mehr als die Hälfte ist Bargeld.
+
+105
+00:05:07,165 --> 00:05:09,251
+Und irgendwo hat es jemand.
+
+106
+00:05:11,751 --> 00:05:13,832
+Das ist der Teil, der in Indien Schlagzeilen machte.
+
+107
+00:05:14,192 --> 00:05:17,060
+Am 4. Dezember, zehn Tage vor der ersten Überweisung,
+
+108
+00:05:17,060 --> 00:05:22,051
+hatte der Chef der indischen Zentralbank öffentlich vor Cyberangriffen auf Banken gewarnt.
+
+109
+00:05:22,411 --> 00:05:25,223
+Am 19. November, fast einen Monat vor dem Angriff,
+
+110
+00:05:25,223 --> 00:05:30,100
+leitete Indiens stellvertretender nationaler Sicherheitsberater ein Treffen zu Cyberbedrohungen für Banken.
+
+111
+00:05:30,460 --> 00:05:31,874
+Die Zentralbank war dabei.
+
+112
+00:05:31,874 --> 00:05:33,760
+Die nationale Cyberbehörde war dabei.
+
+113
+00:05:33,760 --> 00:05:34,650
+Die Banken waren dabei.
+
+114
+00:05:35,010 --> 00:05:38,072
+Eine Liste verdächtiger Internetadressen wurde verteilt,
+
+115
+00:05:38,072 --> 00:05:41,634
+mit einer Anweisung: Verstärkt eure Abwehr und achtet auf diese hier.
+
+116
+00:05:41,994 --> 00:05:43,673
+Laut dem Indian Express
+
+117
+00:05:43,673 --> 00:05:47,503
+standen einige der gegen die Bank of Maharashtra genutzten Adressen auf dieser Liste.
+
+118
+00:05:47,503 --> 00:05:49,602
+Adressen, die nach China und Hongkong zurückverfolgt wurden.
+
+119
+00:05:49,962 --> 00:05:52,490
+Eine Adresse zeigt, woher eine Verbindung kommt.
+
+120
+00:05:52,490 --> 00:05:53,926
+Nicht, wer dahintersteckt.
+
+121
+00:05:53,926 --> 00:05:56,913
+Niemand wurde öffentlich als Angreifer identifiziert.
+
+122
+00:05:57,273 --> 00:06:02,618
+Wochen zuvor hatte Indiens Cyberbehörde auch vor einer Gruppe gewarnt, die sie Crafty Falcon nennt
+
+123
+00:06:02,618 --> 00:06:06,282
+und die öffentliche KI-Werkzeuge nutzt, um Angriffe auf Zahlungssysteme zu automatisieren.
+
+124
+00:06:06,642 --> 00:06:09,400
+Keine offizielle Quelle hat diese Gruppe mit diesem Fall in Verbindung gebracht.
+
+125
+00:06:09,760 --> 00:06:13,027
+Was die Quellen nicht sagen: was die Bank mit der Liste gemacht hat.
+
+126
+00:06:13,387 --> 00:06:15,007
+Und Pune hat das schon einmal erlebt.
+
+127
+00:06:15,367 --> 00:06:18,099
+Im August 2018 verlor eine andere Bank in Pune, Cosmos,
+
+128
+00:06:18,099 --> 00:06:21,806
+in zwei Tagen rund 940 Millionen Rupien (₹94,42 Crore).
+
+129
+00:06:22,166 --> 00:06:25,866
+Damals kamen die Angreifer über das System, das mit den Geldautomaten kommuniziert.
+
+130
+00:06:25,866 --> 00:06:29,085
+Mit geklonten Karten wurde in mehr als 20 Ländern Geld abgehoben.
+
+131
+00:06:29,445 --> 00:06:31,687
+Acht Jahre später, fast dieselbe Summe.
+
+132
+00:06:31,687 --> 00:06:32,594
+Eine andere Tür.
+
+133
+00:06:35,094 --> 00:06:37,735
+Die Polizei in Pune setzte 200 Leute auf den Fall an.
+
+134
+00:06:38,095 --> 00:06:41,322
+Am 27. Dezember gab es die ersten Festnahmen.
+
+135
+00:06:41,322 --> 00:06:43,375
+Ein Paar, festgenommen in Pune.
+
+136
+00:06:43,735 --> 00:06:46,935
+Bis dahin hatte die Polizei mehr als 16 Personen befragt.
+
+137
+00:06:47,295 --> 00:06:51,148
+Die Polizei wirft ihnen vor, rund 13 Millionen Rupien (₹1,30 Crore) des gestohlenen Geldes genutzt zu haben.
+
+138
+00:06:51,508 --> 00:06:54,689
+Und wirft dem Paar vor, über Mittelsleute an Bankkonten gekommen zu sein,
+
+139
+00:06:54,689 --> 00:06:57,871
+indem es den Inhabern eine Provision anbot, getarnt als Investition.
+
+140
+00:06:58,231 --> 00:06:59,643
+Am nächsten Tag zwei weitere.
+
+141
+00:06:59,643 --> 00:07:03,940
+Zwei Männer aus Barmer in Rajasthan, beschuldigt, Bargeld abgehoben zu haben.
+
+142
+00:07:04,300 --> 00:07:05,550
+Vier Menschen festgenommen.
+
+143
+00:07:05,550 --> 00:07:08,169
+Alle bisher auf dem Weg, den das Geld nach draußen nahm.
+
+144
+00:07:08,529 --> 00:07:10,682
+Keinem wird vorgeworfen, in die Bank eingebrochen zu sein.
+
+145
+00:07:11,042 --> 00:07:13,243
+Die Leute, die in die Systeme der Bank gelangten,
+
+146
+00:07:13,243 --> 00:07:15,248
+die die Schlüssel umschrieben, wurden nicht benannt.
+
+147
+00:07:15,608 --> 00:07:18,522
+Die Polizei verfolgt das Geld weiter, auch das Krypto.
+
+148
+00:07:18,522 --> 00:07:19,925
+Die Ermittlungen laufen.
+
+149
+00:07:23,025 --> 00:07:25,130
+Also, Stand Ende Dezember.
+
+150
+00:07:25,130 --> 00:07:28,779
+925 Millionen Rupien (₹92,54 Crore) raus, in vier Tagen.
+
+151
+00:07:29,139 --> 00:07:31,275
+Jeder Kunde entschädigt, von der Bank.
+
+152
+00:07:31,275 --> 00:07:33,642
+Mehr als die Hälfte des Geldes bar abgehoben.
+
+153
+00:07:33,642 --> 00:07:34,970
+Etwa ein Viertel eingefroren.
+
+154
+00:07:35,330 --> 00:07:37,286
+Vier Festnahmen, auf der Bargeldseite.
+
+155
+00:07:37,286 --> 00:07:39,369
+Die Tür selbst: immer noch ein Rätsel.
+
+156
+00:07:39,729 --> 00:07:42,686
+Und die, die wirklich eingebrochen sind? Keine Namen.
+
+157
+00:07:42,686 --> 00:07:44,007
+Keine Gesichter. Keine Festnahmen.
+
+158
+00:07:44,367 --> 00:07:47,071
+Und wenn dir jemand Geld anbietet, um dein Bankkonto zu nutzen,
+
+159
+00:07:47,071 --> 00:07:48,374
+weißt du jetzt, wofür.
+
+160
+00:07:48,734 --> 00:07:51,286
+Alles begann mit einer einzigen SMS
+
+161
+00:07:51,286 --> 00:07:55,217
+über rund 450.000 Rupien, die eine Firma nicht ignorieren wollte.
+
+162
+00:07:55,577 --> 00:07:56,710
+Das ist Siphon Files.
+
+163
+00:07:56,710 --> 00:07:59,730
+Jede Aussage in diesem Video ist in der Beschreibung belegt.

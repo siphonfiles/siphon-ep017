@@ -1,0 +1,651 @@
+1
+00:00:00,600 --> 00:00:06,300
+Pe 17 decembrie, o firmă din orașul indian Pune a primit un SMS de la banca ei.
+
+2
+00:00:06,660 --> 00:00:09,867
+450.000 de rupii (₹4,5 lakh) tocmai plecaseră din contul ei.
+
+3
+00:00:09,867 --> 00:00:11,924
+Nimeni din firmă nu îi trimisese.
+
+4
+00:00:12,284 --> 00:00:13,482
+Au scris băncii.
+
+5
+00:00:13,482 --> 00:00:15,252
+Inginerii băncii au început să caute.
+
+6
+00:00:15,252 --> 00:00:18,897
+Iar transferul mic s-a dovedit capătul unui fir foarte lung.
+
+7
+00:00:19,257 --> 00:00:23,736
+În patru zile, peste 1.100 de transferuri plecaseră de la Bank of Maharashtra,
+
+8
+00:00:23,736 --> 00:00:25,818
+una dintre băncile de stat ale Indiei.
+
+9
+00:00:26,178 --> 00:00:28,603
+925 de milioane de rupii (₹92,54 crore).
+
+10
+00:00:28,603 --> 00:00:29,887
+Cam 10 milioane de dolari.
+
+11
+00:00:29,887 --> 00:00:32,669
+Trimise în conturi de la 57 de bănci diferite.
+
+12
+00:00:33,029 --> 00:00:36,463
+Printre conturile golite: un fond de stat pentru drumuri rurale
+
+13
+00:00:36,463 --> 00:00:37,795
+și federația de cricket a Indiei.
+
+14
+00:00:38,155 --> 00:00:39,799
+Nimeni n-a dat clic pe un link dubios.
+
+15
+00:00:39,799 --> 00:00:41,569
+Nimeni n-a dat vreo parolă.
+
+16
+00:00:41,569 --> 00:00:44,730
+Deci cum au ieșit banii și unde s-au dus?
+
+17
+00:00:49,980 --> 00:00:52,851
+Bank of Maharashtra există din 1935.
+
+18
+00:00:52,851 --> 00:00:56,700
+Sediul ei e în Pune și e deținută de statul indian.
+
+19
+00:00:57,060 --> 00:01:00,792
+Companiile mari și instituțiile statului nu plătesc oamenii pe rând.
+
+20
+00:01:00,792 --> 00:01:03,280
+Încarcă o listă întreagă, iar banca o trimite.
+
+21
+00:01:03,640 --> 00:01:06,639
+La Bank of Maharashtra, serviciul se numește MahaPay.
+
+22
+00:01:06,999 --> 00:01:09,657
+Și pentru că o singură încărcare poate muta milioane,
+
+23
+00:01:09,657 --> 00:01:12,026
+e protejat ca o ușă cu două chei.
+
+24
+00:01:12,386 --> 00:01:14,889
+Prima cheie e o persoană numită „maker”.
+
+25
+00:01:14,889 --> 00:01:16,694
+Ea pregătește plata.
+
+26
+00:01:17,054 --> 00:01:19,659
+A doua cheie e o altă persoană, „checker”-ul.
+
+27
+00:01:19,659 --> 00:01:20,909
+El o aprobă.
+
+28
+00:01:21,269 --> 00:01:22,968
+Nimeni nu poate face ambele lucruri.
+
+29
+00:01:22,968 --> 00:01:24,316
+Asta e tot rostul.
+
+30
+00:01:24,676 --> 00:01:26,825
+Iar peste toate, o parolă unică,
+
+31
+00:01:26,825 --> 00:01:29,888
+trimisă pe telefonul clientului, înainte să plece ceva.
+
+32
+00:01:30,248 --> 00:01:31,533
+Doi oameni și un cod.
+
+33
+00:01:31,533 --> 00:01:33,109
+Ani la rând, a fost de ajuns.
+
+34
+00:01:35,609 --> 00:01:40,139
+Luni, 14 decembrie, a plecat prima plată neautorizată.
+
+35
+00:01:40,499 --> 00:01:44,102
+Poliția spune că atacatorii intraseră în sistemele băncii înseși.
+
+36
+00:01:44,462 --> 00:01:46,237
+Nu în telefonul unui client.
+
+37
+00:01:46,237 --> 00:01:49,027
+Nu în laptopul unui client. În bancă.
+
+38
+00:01:49,387 --> 00:01:52,972
+Potrivit anchetei preliminare relatate de presa indiană,
+
+39
+00:01:52,972 --> 00:01:55,212
+au schimbat cine avea voie să aprobe ce.
+
+40
+00:01:55,572 --> 00:01:58,909
+O singură identitate, susțin ei, a ajuns să țină ambele chei.
+
+41
+00:01:59,269 --> 00:02:04,525
+Anchetatorii au găsit un nume de utilizator pe care nimeni nu-l putea explica.
+
+42
+00:02:04,525 --> 00:02:06,509
+Cinci litere. TMPOS.
+
+43
+00:02:06,869 --> 00:02:08,244
+Și parolele unice?
+
+44
+00:02:08,244 --> 00:02:10,433
+Poliția spune că și pasul acela a fost manipulat.
+
+45
+00:02:10,433 --> 00:02:14,506
+Plățile au trecut fără ca titularii reali să le confirme vreodată.
+
+46
+00:02:14,866 --> 00:02:17,672
+Așa că, patru zile, banca a trimis bani,
+
+47
+00:02:17,672 --> 00:02:19,504
+și fiecare verificare făcută a spus da.
+
+48
+00:02:19,864 --> 00:02:23,958
+Transfer după transfer. 1.113.
+
+49
+00:02:24,318 --> 00:02:25,537
+Nu un singur transfer mare.
+
+50
+00:02:25,537 --> 00:02:29,079
+Sute și sute de transferuri mai mici, întinse pe patru zile.
+
+51
+00:02:29,439 --> 00:02:35,090
+Cei mai mulți au venit dintr-un singur cont: un fond al guvernului din Maharashtra care plătește drumuri în sate.
+
+52
+00:02:35,090 --> 00:02:37,397
+Cam 860 de milioane de rupii (₹86,14 crore).
+
+53
+00:02:37,757 --> 00:02:42,037
+Alte 39 de milioane (₹3,92 crore) au ieșit dintr-un cont legat de BCCI,
+
+54
+00:02:42,037 --> 00:02:44,092
+organismul care conduce cricketul în India.
+
+55
+00:02:44,452 --> 00:02:47,211
+Cum au intrat atacatorii prima dată încă nu se știe.
+
+56
+00:02:47,571 --> 00:02:50,362
+Și patru zile, nimeni din bancă n-a observat.
+
+57
+00:02:52,862 --> 00:02:55,168
+Nu sistemele de monitorizare ale băncii au observat.
+
+58
+00:02:55,168 --> 00:02:56,090
+A fost un client.
+
+59
+00:02:56,450 --> 00:02:59,616
+O firmă din Pune, cu alertele SMS pornite,
+
+60
+00:02:59,616 --> 00:03:02,782
+a văzut pe 17 decembrie o plată pe care n-o recunoștea.
+
+61
+00:03:03,142 --> 00:03:05,659
+I-a scris băncii: noi n-am făcut plata asta.
+
+62
+00:03:06,019 --> 00:03:08,448
+Echipa software a băncii a deschis MahaPay.
+
+63
+00:03:08,448 --> 00:03:09,663
+Și a găsit urma.
+
+64
+00:03:10,023 --> 00:03:12,326
+Pe 18 decembrie, banca a mers la poliție.
+
+65
+00:03:12,326 --> 00:03:14,629
+Pe 19 decembrie, a anunțat bursele.
+
+66
+00:03:14,989 --> 00:03:17,463
+Prima comunicare nu spunea câți bani lipseau.
+
+67
+00:03:17,463 --> 00:03:20,147
+Spunea că impactul nu era de așteptat să fie semnificativ.
+
+68
+00:03:20,507 --> 00:03:24,072
+În următoarea zi de tranzacționare, acțiunile băncii au scăzut cu circa 6%.
+
+69
+00:03:24,432 --> 00:03:27,672
+Pe 20 decembrie, federația de cricket a dat propriul comunicat.
+
+70
+00:03:27,672 --> 00:03:29,509
+Banca pusese înapoi fiecare rupie.
+
+71
+00:03:29,509 --> 00:03:30,967
+Federația nu pierduse nimic.
+
+72
+00:03:31,327 --> 00:03:34,432
+Federația a adăugat că atacul lovise sistemele băncii,
+
+73
+00:03:34,432 --> 00:03:37,169
+nu controalele ei, care cer semnătura a doi oameni.
+
+74
+00:03:37,529 --> 00:03:39,451
+Și fondul de drumuri a fost realimentat.
+
+75
+00:03:39,451 --> 00:03:43,174
+Cam 860 de milioane de rupii (₹86,14 crore), puse înapoi de bancă.
+
+76
+00:03:43,534 --> 00:03:45,245
+Deci clienții și-au primit banii înapoi.
+
+77
+00:03:45,245 --> 00:03:48,097
+Ceea ce înseamnă că banii care lipsesc acum sunt ai băncii.
+
+78
+00:03:48,457 --> 00:03:50,001
+Iar banii aceia deja se mișcau.
+
+79
+00:03:52,501 --> 00:03:54,971
+Transferurile nu au mers într-un singur cont.
+
+80
+00:03:54,971 --> 00:03:57,125
+Au mers în conturi de la 57 de bănci.
+
+81
+00:03:57,485 --> 00:04:01,636
+Multe dintre ele, spune poliția, sunt ceea ce anchetatorii numesc conturi-catâr.
+
+82
+00:04:01,996 --> 00:04:04,421
+Un cont-catâr e un cont bancar închiriat.
+
+83
+00:04:04,421 --> 00:04:05,965
+Titularul primește un comision.
+
+84
+00:04:05,965 --> 00:04:07,894
+Altcineva îl folosește ca să mute bani.
+
+85
+00:04:08,254 --> 00:04:12,750
+Anchetatorii au semnalat până acum peste 71.000 de conturi.
+
+86
+00:04:12,750 --> 00:04:14,564
+Peste 35.000 sunt înghețate.
+
+87
+00:04:14,924 --> 00:04:17,586
+Primele șase persoane reținute de poliție primiseră, spune poliția,
+
+88
+00:04:17,586 --> 00:04:20,750
+peste 100 de milioane de rupii (₹10 crore) în total.
+
+89
+00:04:21,110 --> 00:04:23,725
+Dar mulți dintre bani n-au rămas mult timp digitali.
+
+90
+00:04:24,085 --> 00:04:28,986
+Comisarul poliției din Pune spune că circa 510 milioane de rupii (₹51 crore) au fost scoase cash.
+
+91
+00:04:28,986 --> 00:04:30,548
+Mai mult de jumătate din tot.
+
+92
+00:04:30,908 --> 00:04:34,693
+Iar odată ce banii cash ies dintr-o sucursală, urmărirea lor devine mult mai grea.
+
+93
+00:04:35,053 --> 00:04:38,284
+În 13 state. Maharashtra. Kerala.
+
+94
+00:04:38,284 --> 00:04:40,494
+Karnataka. Delhi. Gujarat.
+
+95
+00:04:40,854 --> 00:04:43,002
+Bancomatele au limite zilnice.
+
+96
+00:04:43,002 --> 00:04:45,284
+Așa că cea mai mare parte, cam 450 de milioane,
+
+97
+00:04:45,284 --> 00:04:49,378
+a ieșit la ghișeu, cu cecuri și formulare de retragere.
+
+98
+00:04:49,738 --> 00:04:52,006
+Sucursale obișnuite. Formulare obișnuite.
+
+99
+00:04:52,006 --> 00:04:53,874
+Nume reale pe conturi reale.
+
+100
+00:04:54,234 --> 00:04:57,506
+O parte din rest, spun anchetatorii, a fost transformată în cripto.
+
+101
+00:04:57,506 --> 00:05:00,014
+Urmăresc portofele și conturi de exchange.
+
+102
+00:05:00,374 --> 00:05:03,705
+Înghețați până acum: circa 210 milioane de rupii (₹21 crore).
+
+103
+00:05:04,065 --> 00:05:05,869
+Deci cam un sfert e oprit.
+
+104
+00:05:05,869 --> 00:05:07,165
+Mai mult de jumătate e cash.
+
+105
+00:05:07,165 --> 00:05:09,251
+Și undeva, cineva îi ține.
+
+106
+00:05:11,751 --> 00:05:13,832
+Iată partea care a făcut titluri în India.
+
+107
+00:05:14,192 --> 00:05:17,060
+Pe 4 decembrie, cu zece zile înainte de primul transfer,
+
+108
+00:05:17,060 --> 00:05:22,051
+guvernatorul băncii centrale a Indiei avertizase public despre amenințările cibernetice la adresa băncilor.
+
+109
+00:05:22,411 --> 00:05:25,223
+Pe 19 noiembrie, cu aproape o lună înainte de atac,
+
+110
+00:05:25,223 --> 00:05:30,100
+adjunctul consilierului național de securitate al Indiei a condus o ședință despre amenințările cibernetice la adresa băncilor.
+
+111
+00:05:30,460 --> 00:05:31,874
+Banca centrală a fost acolo.
+
+112
+00:05:31,874 --> 00:05:33,760
+Agenția națională de securitate cibernetică a fost acolo.
+
+113
+00:05:33,760 --> 00:05:34,650
+Băncile au fost acolo.
+
+114
+00:05:35,010 --> 00:05:38,072
+S-a împărțit o listă de adrese de internet suspecte,
+
+115
+00:05:38,072 --> 00:05:41,634
+cu o instrucțiune: întăriți-vă apărarea și urmăriți-le pe acestea.
+
+116
+00:05:41,994 --> 00:05:43,673
+Potrivit Indian Express,
+
+117
+00:05:43,673 --> 00:05:47,503
+unele dintre adresele folosite împotriva Bank of Maharashtra erau pe acea listă.
+
+118
+00:05:47,503 --> 00:05:49,602
+Adrese urmărite până în China și Hong Kong.
+
+119
+00:05:49,962 --> 00:05:52,490
+O adresă e locul de unde vine o conexiune.
+
+120
+00:05:52,490 --> 00:05:53,926
+Nu e cine se află în spatele ei.
+
+121
+00:05:53,926 --> 00:05:56,913
+Nimeni n-a fost identificat public ca atacator.
+
+122
+00:05:57,273 --> 00:06:02,618
+Cu câteva săptămâni înainte, agenția cibernetică a Indiei avertizase și despre un grup pe care îl numește Crafty Falcon,
+
+123
+00:06:02,618 --> 00:06:06,282
+care folosește unelte AI publice ca să automatizeze atacuri asupra sistemelor de plăți.
+
+124
+00:06:06,642 --> 00:06:09,400
+Nicio sursă oficială n-a legat acel grup de acest caz.
+
+125
+00:06:09,760 --> 00:06:13,027
+Ce nu spun sursele e ce a făcut banca cu lista.
+
+126
+00:06:13,387 --> 00:06:15,007
+Iar Pune a mai văzut asta.
+
+127
+00:06:15,367 --> 00:06:18,099
+În august 2018, o altă bancă din Pune, Cosmos,
+
+128
+00:06:18,099 --> 00:06:21,806
+a pierdut circa 940 de milioane de rupii (₹94,42 crore) în două zile.
+
+129
+00:06:22,166 --> 00:06:25,866
+Atunci, atacatorii au trecut prin sistemul care comunică cu bancomatele.
+
+130
+00:06:25,866 --> 00:06:29,085
+Carduri clonate au fost folosite ca să scoată bani în peste 20 de țări.
+
+131
+00:06:29,445 --> 00:06:31,687
+Opt ani mai târziu, aproape aceeași sumă.
+
+132
+00:06:31,687 --> 00:06:32,594
+O altă ușă.
+
+133
+00:06:35,094 --> 00:06:37,735
+Poliția din Pune a pus 200 de oameni pe caz.
+
+134
+00:06:38,095 --> 00:06:41,322
+Pe 27 decembrie, a făcut primele arestări.
+
+135
+00:06:41,322 --> 00:06:43,375
+Un cuplu, ridicat în Pune.
+
+136
+00:06:43,735 --> 00:06:46,935
+Până atunci, poliția interogase peste 16 persoane.
+
+137
+00:06:47,295 --> 00:06:51,148
+Poliția susține că au folosit circa 13 milioane de rupii (₹1,30 crore) din banii furați.
+
+138
+00:06:51,508 --> 00:06:54,689
+Și susține că cuplul a găsit conturi bancare prin intermediari,
+
+139
+00:06:54,689 --> 00:06:57,871
+oferind titularilor un comision, deghizat în investiție.
+
+140
+00:06:58,231 --> 00:06:59,643
+A doua zi, încă doi.
+
+141
+00:06:59,643 --> 00:07:03,940
+Doi bărbați din Barmer, în Rajasthan, acuzați că au făcut retrageri cash.
+
+142
+00:07:04,300 --> 00:07:05,550
+Patru persoane arestate.
+
+143
+00:07:05,550 --> 00:07:08,169
+Toate, deocamdată, pe drumul de ieșire al banilor.
+
+144
+00:07:08,529 --> 00:07:10,682
+Niciuna nu e acuzată că a spart banca.
+
+145
+00:07:11,042 --> 00:07:13,243
+Cei care au intrat în sistemele băncii,
+
+146
+00:07:13,243 --> 00:07:15,248
+care au rescris cheile, n-au fost numiți.
+
+147
+00:07:15,608 --> 00:07:18,522
+Poliția încă urmărește banii, inclusiv cripto.
+
+148
+00:07:18,522 --> 00:07:19,925
+Ancheta e deschisă.
+
+149
+00:07:23,025 --> 00:07:25,130
+Deci, la final de decembrie.
+
+150
+00:07:25,130 --> 00:07:28,779
+925 de milioane de rupii (₹92,54 crore) ieșiți, în patru zile.
+
+151
+00:07:29,139 --> 00:07:31,275
+Fiecare client despăgubit, de bancă.
+
+152
+00:07:31,275 --> 00:07:33,642
+Mai mult de jumătate din bani dispăruți cash.
+
+153
+00:07:33,642 --> 00:07:34,970
+Cam un sfert înghețat.
+
+154
+00:07:35,330 --> 00:07:37,286
+Patru arestări, pe partea de cash.
+
+155
+00:07:37,286 --> 00:07:39,369
+Ușa în sine, încă un mister.
+
+156
+00:07:39,729 --> 00:07:42,686
+Iar cei care chiar au spart? Niciun nume.
+
+157
+00:07:42,686 --> 00:07:44,007
+Nicio față. Nicio arestare.
+
+158
+00:07:44,367 --> 00:07:47,071
+Și dacă cineva îți oferă bani ca să-ți folosească contul bancar,
+
+159
+00:07:47,071 --> 00:07:48,374
+acum știi la ce folosește.
+
+160
+00:07:48,734 --> 00:07:51,286
+Totul a început cu un singur SMS,
+
+161
+00:07:51,286 --> 00:07:55,217
+de circa 450.000 de rupii, pe care o firmă a refuzat să-l ignore.
+
+162
+00:07:55,577 --> 00:07:56,710
+Acesta e Siphon Files.
+
+163
+00:07:56,710 --> 00:07:59,730
+Fiecare afirmație din acest video are sursa în descriere.

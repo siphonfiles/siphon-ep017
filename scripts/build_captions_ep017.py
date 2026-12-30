@@ -1,7 +1,7 @@
-"""Build translated SRTs for ep. 015 from one-line-per-cue text files and check them.
+"""Build translated SRTs for ep. 017 from one-line-per-cue text files and check them.
 
-Input:  episodes/publish/captions016/<lang>.txt  (155 lines, same order as the English SRT)
-Output: episodes/publish/captions016/017-captions-<lang>.srt (same timings as 017-captions-en.srt)
+Input:  episodes/publish/captions017/<lang>.txt  (155 lines, same order as the English SRT)
+Output: episodes/publish/captions017/017-captions-<lang>.srt (same timings as 017-captions-en.srt)
 
 Checks (printed, non-zero exit on hard errors):
   - exactly as many non-empty lines as English cues
@@ -13,7 +13,7 @@ Checks (printed, non-zero exit on hard errors):
 import re, sys, pathlib, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-DIR = ROOT / "episodes/publish/captions016"
+DIR = ROOT / "episodes/publish/captions017"
 EN_SRT = ROOT / "episodes/publish/017-captions-en.srt"
 
 blocks = EN_SRT.read_text().strip().split("\n\n")
@@ -36,7 +36,7 @@ for i, line in enumerate(en):
 if cur:
     groups.append(cur)
 
-NAMES = ["Gelsenkirchen", "Buer", "Sparkasse", "Rolex", "Audi", "RS 6", "Mercedes", "Hanover", "Essen", "Der Spiegel", "Siphon Files"]
+NAMES = ["Pune", "Bank of Maharashtra", "MahaPay", "BCCI", "TMPOS", "Maharashtra", "Kerala", "Karnataka", "Delhi", "Gujarat", "Barmer", "Rajasthan", "Cosmos", "Indian Express", "Crafty Falcon", "Siphon Files"]
 TIME_MAP = {}
 NON_LATIN = {"ru", "ja", "ko", "hi"}
 
