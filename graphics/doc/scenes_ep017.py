@@ -147,9 +147,9 @@ def headline_numbers(ctx, t, d, source=None):
              ("57", "BANKS ON THE OTHER END", INK), ("4", "DAYS", AMBER)]
     for i, (big, small, col) in enumerate(items):
         q = ease_out(prog(t, 0.15 + i * 0.5, 0.45))
-        x = 220 + (i % 2) * 800
+        x = 220 + (i % 2) * 900
         y = 360 + (i // 2) * 330
-        text(ctx, big, x, y + 30 * (1 - q), col, a * q, face=MONO, size=104 if i else 96, bold=True)
+        text(ctx, big, x, y + 30 * (1 - q), col, a * q, face=MONO, size=104 if i else 84, bold=True)
         _label(ctx, small, x + 4, y + 70, a * q, GREY, 22)
     _src(ctx, source, a)
 
@@ -431,7 +431,7 @@ def cosmos_compare(ctx, t, d, source=None):
         _box(ctx, x, 260, 720, 560, col, a * q, fill=0.05, lw=2)
         _label(ctx, when, x + 40, 330, a * q, col if col is RED else INK, 22)
         _label(ctx, who, x + 40, 380, a * q, GREY, 17)
-        text(ctx, amt, x + 40, 520, INK, a * q, face=MONO, size=78, bold=True)
+        text(ctx, amt, x + 40, 520, INK, a * q, face=MONO, size=62, bold=True)
         _label(ctx, dur, x + 40, 600, a * q, AMBER, 24)
         _label(ctx, "THE DOOR", x + 40, 690, a * q, GREY, 16)
         text(ctx, door, x + 40, 750, INK, a * q, face=HEAD, size=36, bold=True)
