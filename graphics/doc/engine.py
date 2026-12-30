@@ -244,6 +244,21 @@ elif THEME == "ep016":
     SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
 
 
+# SIPHON_THEME=ep017 (Bank of Maharashtra cyber heist): deep night navy, saffron accent (Indian evening light),
+# warm white, red only for the unauthorised transfers; backdrop: one source on the left fanning out faint transfer
+# lines to 57 bank ticks on the right, a pulse travelling along a different line every moment.
+elif THEME == "ep017":
+    BG = (0x0B / 255, 0x10 / 255, 0x16 / 255)
+    AMBER = (0xF2 / 255, 0xA3 / 255, 0x3A / 255)
+    INK = (0xEF / 255, 0xEC / 255, 0xE4 / 255)
+    GREY = (0x8C / 255, 0x95 / 255, 0x9E / 255)
+    DIM = (0x18 / 255, 0x1F / 255, 0x27 / 255)
+    RED = (0xE5 / 255, 0x48 / 255, 0x3E / 255)
+    HEAD = os.environ.get("SIPHON_HEAD", "Inter")
+    MONO = os.environ.get("SIPHON_MONO", "JetBrains Mono")
+    SERIF = os.environ.get("SIPHON_SERIF", "Noto Serif")
+
+
 # --- easing ------------------------------------------------------------------
 def clamp(x, a=0.0, b=1.0):
     return max(a, min(b, x))
@@ -946,6 +961,46 @@ def backdrop_boxes(ctx, t):
     ctx.restore()
 
 
+def backdrop_transfers(ctx, t):
+    """ep017 backdrop: one source fanning out faint transfer lines to 57 bank ticks; pulses run along the lines."""
+    ctx.save()
+    sx, sy = 120, H / 2
+    n = 57
+    top, bot = 70, H - 70
+    xr = W - 90
+    for k in range(n):
+        y = top + (bot - top) * k / (n - 1)
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.028)
+        ctx.set_line_width(1.0)
+        ctx.move_to(sx, sy)
+        ctx.curve_to(W * 0.45, sy, W * 0.55, y, xr, y)
+        ctx.stroke()
+        ctx.set_source_rgba(INK[0], INK[1], INK[2], 0.07)
+        ctx.rectangle(xr + 6, y - 1, 16, 2)
+        ctx.fill()
+    for j in range(5):
+        ph = (t * 0.32 + j * 0.2) % 1.0
+        k = int((t * 0.32 + j * 0.2) // 1.0 * 23 + j * 11) % n
+        y = top + (bot - top) * k / (n - 1)
+        u = ph
+        a = (1 - u) ** 3; b = 3 * (1 - u) ** 2 * u; c = 3 * (1 - u) * u * u; d = u ** 3
+        px = a * sx + b * W * 0.45 + c * W * 0.55 + d * xr
+        py = a * sy + b * sy + c * y + d * y
+        g = cairo.RadialGradient(px, py, 0, px, py, 26)
+        g.add_color_stop_rgba(0, AMBER[0], AMBER[1], AMBER[2], 0.10 * math.sin(math.pi * u))
+        g.add_color_stop_rgba(1, AMBER[0], AMBER[1], AMBER[2], 0)
+        ctx.set_source(g)
+        ctx.arc(px, py, 26, 0, 2 * math.pi)
+        ctx.fill()
+    g = cairo.RadialGradient(sx, sy, 0, sx, sy, 160)
+    g.add_color_stop_rgba(0, AMBER[0], AMBER[1], AMBER[2], 0.05)
+    g.add_color_stop_rgba(1, AMBER[0], AMBER[1], AMBER[2], 0)
+    ctx.set_source(g)
+    ctx.arc(sx, sy, 160, 0, 2 * math.pi)
+    ctx.fill()
+    ctx.restore()
+
+
 # --- rendering ---------------------------------------------------------------
 _TIMELINE = None
 
@@ -986,6 +1041,8 @@ def _render_frame(i):
         backdrop_fanout(ctx, t)
     elif THEME == "ep016":
         backdrop_boxes(ctx, t)
+    elif THEME == "ep017":
+        backdrop_transfers(ctx, t)
     for start, end, fn, params in _TIMELINE:
         if start <= t < end:
             ctx.save()
