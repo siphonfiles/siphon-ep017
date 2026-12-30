@@ -184,7 +184,7 @@ def build(tl):
     L("d4", P(G.frozen_accounts, source="[S3]"), IL("d4_frozen_cards", "in"))
     L("d4b", ST("Six detained first.", I_, v=21), ST("More than ₹10 crore in their accounts, police say.", G_, v=49))
     L("d5", ST("A lot of it didn't stay digital.", A, v=22))
-    L("d6", P(G.money_split, source="[S3] [S4]"), IL("d6_cash_counting_machine", "in", statement="More than half, in cash."))
+    L("d6", P(G.money_split, source="[S3] [S4]"), ST("More than half, in cash.", R_, v=54))
     L("d6b", IL("d12_cash_bag_shadow", "in", statement="Once cash leaves a branch, the trail goes cold."))
     L("d7", P(G.state_chips, source="[S4]"), IL("d7_highway_india_night", "in"))
     L("d8", IL("d8_cheque_book", "in", kicker="~₹45 CRORE · CHEQUES AND WITHDRAWAL SLIPS", source="[S4]"),

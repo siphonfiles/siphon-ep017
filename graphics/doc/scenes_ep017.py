@@ -324,7 +324,7 @@ def money_split(ctx, t, d, source=None):
         ctx.rectangle(x, y0, w * q, hb)
         ctx.fill()
         _label(ctx, lab, x + 6, y0 + hb + 50 + (i % 2) * 44, a * q, col, 17)
-        _label(ctx, f"~{val:.0f}" if i < 3 else f"~{val:.0f}", x + 6, y0 - 20, a * q, INK, 20)
+        _label(ctx, f"~{val:.0f}" if i < 3 else f"~{int(val)}", x + 6, y0 - 20, a * q, INK, 20)
         x += w
     q = ease_out(prog(t, 2.4, 0.5))
     text(ctx, "More than half, out in cash.", W / 2, 820, INK, a * q, align="center", face=HEAD, size=54)
@@ -401,7 +401,7 @@ def warning_line(ctx, t, d, upto=5, v=0, source=None):
         up = i % 2 == 0
         _label(ctx, dt, x, y - 60 if up else y + 70, a * q, col if col is not GREY else INK, 26, "center")
         _label(ctx, what, x, y - 110 if up else y + 120, a * q, INK, 16, "center")
-        _label(ctx, sub.upper(), x, y - 150 if up else y + 160, a * q, GREY, 13, "center", maxw=330)
+        _label(ctx, sub.upper(), x, y - 150 if up else y + 160, a * q, GREY, 15, "center", maxw=340)
     _src(ctx, source, a)
 
 
