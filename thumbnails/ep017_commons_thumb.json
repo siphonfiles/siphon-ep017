@@ -1,41 +1,59 @@
 {
- "photo": "assets/commons/bank_of_maharashtra_pune_main.jpg",
- "pre": [
-  650,
+ "bgphoto": "assets/commons/bank_of_maharashtra_pune_main.jpg",
+ "bgpre": [
+  400,
   0,
-  3450,
+  3998,
   2248
  ],
- "pw": 900,
- "px": 380,
+ "bgfocus": [
+  0.5,
+  0.45
+ ],
+ "bgbright": 0.75,
+ "photo": "assets/commons/sanjay_malhotra_rbi.jpg",
+ "pre": [
+  0,
+  0,
+  391,
+  521
+ ],
+ "pw": 520,
+ "px": 760,
  "focus": [
   0.55,
-  0.5
+  0.35
  ],
  "side": "left",
  "dark": [
-  600,
-  300
+  560,
+  240
  ],
- "bright": 0.9,
- "contrast": 1.2,
+ "maxw": 560,
  "y": 60,
- "feather": 200,
+ "vignette": [
+  0.55,
+  0.38,
+  300,
+  170
+ ],
+ "feather": 150,
+ "contrast": 1.1,
  "lines": [
   [
    "₹92 CRORE",
    "Y",
-   150
+   140
   ],
   [
    "GONE IN",
    "W",
-   130
+   120
   ],
   [
    "4 DAYS.",
    "R",
-   150
+   140
   ]
  ]
 }
