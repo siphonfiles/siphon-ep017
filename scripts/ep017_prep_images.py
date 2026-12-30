@@ -8,7 +8,7 @@ R = sys.argv[1]
 OUT = "illustrations/ep017/img"; os.makedirs(OUT, exist_ok=True)
 RUNS = ["run-12", "run-13"]           # later runs replace earlier ones (fixes)
 REJECT = set(json.load(open("illustrations/ep017/rejected.json")))
-BLUR = {"t4_bank_building_night": [(1135, 410, 1220, 490), (945, 505, 1040, 545)], "f1_bank_dawn": [(1080, 0, 1215, 130)]}
+BLUR = {"t4_bank_building_night": [(1135, 410, 1220, 490), (942, 545, 1042, 590)], "f1_bank_dawn": [(1080, 0, 1215, 130)]}
 OUTSIDE = {"t4_bank_building_night", "t6_village_road", "t6b_cricket_ground_night", "k5_police_station_exterior", "k8_cricket_pavilion_morning", "d7_highway_india_night", "d8b_atm_night", "h5_desert_town_dusk", "f1_bank_dawn"}
 
 

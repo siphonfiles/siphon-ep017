@@ -1,4 +1,4 @@
-"""English captions (SRT) for ep. 015 (Gelsenkirchen heist): one cue per sentence (long sentences split
+"""English captions (SRT) for ep. 017 (Bank of Maharashtra cyber heist): one cue per sentence (long sentences split
 at a comma), timed by character share inside each spoken line.
 Usage: python3 scripts/make_captions_ep017.py -> episodes/publish/017-captions-en.srt"""
 import json, os, re
@@ -6,25 +6,33 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 tl = json.load(open(os.path.join(ROOT, "graphics/doc/ep017_full.timeline.json")))
 MAXC = 80
 
-SHOW = [("At six in the morning, on the Saturday after Christmas,", "At 6 a.m. on the Saturday after Christmas,"),
-        ("twenty firefighters", "20 firefighters"), ("Four and a half hours later", "Four and a half hours later"),
-        ("More than three thousand of them", "More than 3,000 of them"),
-        ("more than a hundred and fifty million euros", "more than €150 million"),
-        ("over a hundred and fifty million euros", "over €150 million"),
-        ("three thousand two hundred and fifty safe deposit boxes", "3,250 safe deposit boxes"),
-        ("Almost four hundred thousand euros", "Almost €400,000"), ("ten thousand three hundred euros", "€10,300"), ("pays ten thousand three hundred", "pays €10,300"),
-        ("about forty centimetres wide", "about 40 cm wide"), ("ten forty-five on Saturday morning", "10:45 on Saturday morning"),
-        ("two forty-four in the afternoon", "14:44"), ("two minutes to four in the morning", "3:58 a.m."),
-        ("about two hundred customers", "about 200 customers"), ("ten and ninety million euros", "€10 million and €90 million"),
-        ("nearly three hundred officers", "nearly 300 officers"), ("a hundred and twenty more investigators", "120 more investigators"),
-        ("Audi R S 6", "Audi RS 6"), ("more than two hundred kilometres", "more than 200 kilometres"),
-        ("about three hundred usable traces", "about 300 usable traces"), ("some fifty thousand recovered items", "some 50,000 recovered items"),
-        ("almost a thousand boxes", "almost 1,000 boxes"), ("more than seven hundred cases", "more than 700 cases"),
-        ("about forty-nine thousand euros", "about €49,000"), ("about four hundred thousand", "about €400,000"),
-        ("Thirty-three cases", "33 cases"), ("up to a hundred more", "up to 100 more"),
-        ("Eighty-three pages", "83 pages"), ("January nineteen ninety-eight", "January 1998"),
-        ("about thirty bank staff", "about 30 bank staff"), ("More than three thousand boxes opened", "More than 3,000 boxes opened"),
-        ("Three hundred traces", "300 traces"), ("Twelve, thirteen hours a day", "12, 13 hours a day")]
+SHOW = [("On the seventeenth of December,", "On 17 December,"),
+        ("Four hundred and fifty thousand rupees", "450,000 rupees (₹4.5 lakh)"),
+        ("more than one thousand one hundred transfers", "more than 1,100 transfers"),
+        ("Nine hundred and twenty-five million rupees", "925 million rupees (₹92.54 crore)"),
+        ("About ten million dollars", "About $10 million"), ("fifty-seven different banks", "57 different banks"),
+        ("since 1935", "since 1935"), ("Maha Pay", "MahaPay"),
+        ("On Monday, the fourteenth of December,", "On Monday, 14 December,"),
+        ("T, M, P, O, S.", "TMPOS."), ("One thousand, one hundred and thirteen of them", "1,113 of them"),
+        ("About eight hundred and sixty million rupees", "About 860 million rupees (₹86.14 crore)"),
+        ("Another thirty-nine million", "Another 39 million (₹3.92 crore)"), ("the B C C I", "the BCCI"),
+        ("on the seventeenth", "on 17 December"), ("On the eighteenth,", "On 18 December,"),
+        ("On the nineteenth,", "On 19 December,"), ("about six per cent", "about 6%"),
+        ("On the twentieth,", "On 20 December,"),
+        ("About eight hundred and sixty million rupees, put back by the bank", "About 860 million rupees, put back by the bank"),
+        ("fifty-seven banks", "57 banks"), ("more than seventy-one thousand accounts", "more than 71,000 accounts"),
+        ("Over thirty-five thousand", "Over 35,000"), ("more than a hundred million rupees", "more than 100 million rupees (₹10 crore)"),
+        ("about five hundred and ten million rupees", "about 510 million rupees (₹51 crore)"),
+        ("thirteen states", "13 states"), ("around four hundred and fifty million", "around 450 million"),
+        ("about two hundred and ten million rupees", "about 210 million rupees (₹21 crore)"),
+        ("On the fourth of December,", "On 4 December,"), ("On the nineteenth of November,", "On 19 November,"),
+        ("about nine hundred and forty million rupees", "about 940 million rupees (₹94.42 crore)"),
+        ("In August 2018", "In August 2018"), ("more than twenty countries", "more than 20 countries"),
+        ("two hundred people", "200 people"), ("On the twenty-seventh of December,", "On 27 December,"),
+        ("about thirteen million rupees", "about 13 million rupees (₹1.30 crore)"),
+        ("more than sixteen people", "more than 16 people"),
+        ("Nine hundred and twenty-five million rupees out", "925 million rupees out"),
+        ("about four hundred and fifty thousand rupees", "about 450,000 rupees")]
 
 def chunks(text):
     for a, b in SHOW:
