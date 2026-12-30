@@ -17,7 +17,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 
 - `a1` Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.  _[S3]_
 - `a2` At Bank of Maharashtra, that service is called Maha Pay.  _[S3]_
-- `a3` And because a single upload can move crores, it's protected like a door with two keys.  _[S1]_
+- `a3` And because a single upload can move millions, it's protected like a door with two keys.  _[S1]_
 - `a4` The first key is a person called the maker. The maker prepares the payment.  _[S1]_
 - `a5` The second key is a different person, the checker. The checker approves it.  _[S1]_
 - `a6` One person can never do both. That's the whole point.  _[S1]_
