@@ -218,7 +218,7 @@ def build(tl):
     L("h1", IL("h1_investigation_room", "out", kicker="200 PEOPLE ON THE CASE", source="[S1]"))
     L("h2", P(G.arrests_board, upto=1, v=1, source="[S7]"), IL("h2_handcuffs_table", "in", statement="The first arrests."))
     L("h2b", ST("More than sixteen people questioned.", G_, v=38))
-    L("h3", P(N.count_up, v=2, value=1.30, prefix="₹", suffix=" CRORE", decimals=2, caption="ALLEGEDLY USED BY THE COUPLE", source="[S7]"))
+    L("h3", P(E.big_number_v, v=1, value=1.30, prefix="₹", suffix=" CR", decimals=2, caption="ALLEGEDLY USED BY THE COUPLE", source="[S7]"))
     L("h4", ST("A commission, dressed up as an investment.", I_, v=39), ST("Accounts found through middlemen.", G_, v=50))
     L("h5", IL("h5_desert_town_dusk", "in", kicker="BARMER · RAJASTHAN", source="[S8]"), P(G.arrests_board, upto=2, v=2, source="[S8]"))
     L("h6", P(G.arrests_board, upto=3, v=3, source="[S7] [S8]"))
