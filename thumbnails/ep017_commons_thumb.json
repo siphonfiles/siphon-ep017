@@ -1,0 +1,41 @@
+{
+ "photo": "assets/commons/bank_of_maharashtra_pune_main.jpg",
+ "pre": [
+  650,
+  0,
+  3450,
+  2248
+ ],
+ "pw": 900,
+ "px": 380,
+ "focus": [
+  0.55,
+  0.5
+ ],
+ "side": "left",
+ "dark": [
+  600,
+  300
+ ],
+ "bright": 0.9,
+ "contrast": 1.2,
+ "y": 60,
+ "feather": 200,
+ "lines": [
+  [
+   "₹92 CRORE",
+   "Y",
+   150
+  ],
+  [
+   "GONE IN",
+   "W",
+   130
+  ],
+  [
+   "4 DAYS.",
+   "R",
+   150
+  ]
+ ]
+}

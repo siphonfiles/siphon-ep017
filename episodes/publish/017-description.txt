@@ -24,9 +24,11 @@ Sources
 [S11] Hindustan Times on the Cosmos Bank cyber attack in Pune (15 and 17 August 2018)
 [S12] Bank of Maharashtra: founded 1935, head office in Pune, nationalised 1969
 
-All images are illustrations. Messages, screens, user IDs and addresses shown on screen are reconstructions for illustration; the IP addresses are masked. No real people are shown.
+All images are illustrations. Messages, screens, user IDs and addresses shown on screen are reconstructions for illustration; the IP addresses are masked. No real people are shown in the video.
 The investigation is ongoing and nobody has been convicted. The method described is what police and the preliminary investigation allege. Nobody has been publicly identified as the attacker, and no official source has linked the "Crafty Falcon" group to this case.
 Rupee figures are converted to US dollars approximately. Figures are as of the date this video was made (30 December 2026). AI tools helped create this video.
 Never let anyone use your bank account for a commission: in India, report cyber fraud at cybercrime.gov.in or on 1930.
 
 #cybercrime #banking #india
+
+Thumbnail photo of the Bank of Maharashtra main branch in Pune: DesiBoy101, CC BY 4.0, via Wikimedia Commons (File:Bank of Maharashtra Pune Main branch.jpg), cropped, darkened and with text added.
