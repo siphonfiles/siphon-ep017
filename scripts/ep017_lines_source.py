@@ -71,14 +71,14 @@ vo("k6", "That first filing didn't say how much was gone. It said the impact was
 vo("k7", "The next trading day, the bank's shares fell about six per cent.", "S9")
 vo("k8", "On the twentieth, the cricket board put out its own statement. The bank had put every rupee back. The board had lost nothing.", "S2")
 vo("k8b", "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.", "S2")
-vo("k9", "The roads fund was refilled too. About eight hundred and sixty million rupees, put back by the bank.", "S3")
+vo("k9", "The money for the village roads came back as well. About eight hundred and sixty million rupees, put back by the bank.", "S3")
 vo("k10", "So the customers were made whole. Which means the money that's missing now is the bank's.", "S3")
 vo("k11", "And that money was already moving.", "S4")
 
 # ------------------------------------------------------------------ act 4: where it went
 card("c4", 1.8, "4 · WHERE IT WENT")
 vo("d1", "The transfers didn't go to one account. They went to accounts at fifty-seven banks.", "S1")
-vo("d2", "Many of them, police say, are what investigators call mule accounts.", "S7")
+vo("d2", "Many of them, police say, are what investigators call money mule accounts.", "S7")
 vo("d3", "A mule account is a bank account rented out. The owner gets a commission. Someone else uses it to move money.", "S7")
 vo("d4", "Investigators have now flagged more than seventy-one thousand accounts. Over thirty-five thousand are frozen.", "S3")
 vo("d4b", "The first six people police detained had, police say, received more than a hundred million rupees between them.", "S4")
@@ -105,13 +105,13 @@ vo("e7", "Weeks earlier, India's cyber agency had also warned about a group it c
 vo("e8", "No official source has linked that group to this case.", "S6")
 vo("e9", "What the sources don't say is what the bank did with the list.", "S5")
 vo("e10", "And Pune has seen this before.", "S11")
-vo("e11", "In August 2018, another Pune bank, Cosmos, lost about nine hundred and forty million rupees in two days.", "S11")
+vo("e11", "In August 2018, another bank in the same city, Cosmos, lost about nine hundred and forty million rupees in two days.", "S11")
 vo("e12", "That time, the attackers went through the system that talks to cash machines. Cloned cards were used to pull out money in more than twenty countries.", "S11")
 vo("e13", "Eight years later, almost the same amount. A different door.", "S1, S11")
 
 # ------------------------------------------------------------------ act 6: the hunt
 card("c6", 1.8, "6 · THE HUNT")
-vo("h1", "Pune police put two hundred people on the case.", "S1")
+vo("h1", "The police in Pune put two hundred people on the case.", "S1")
 vo("h2", "On the twenty-seventh of December, they made the first arrests. A couple, picked up in Pune.", "S7")
 vo("h2b", "By then, police had questioned more than sixteen people.", "S7")
 vo("h3", "Police allege they used about thirteen million rupees of the stolen money.", "S7")
