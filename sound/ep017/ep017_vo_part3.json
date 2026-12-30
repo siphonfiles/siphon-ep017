@@ -1,5 +1,10 @@
 [
  {
+  "id": "e2",
+  "text": "On the nineteenth of November, almost a month before the attack, India's deputy national security adviser chaired a meeting on cyber threats to banks.",
+  "seed": 1
+ },
+ {
   "id": "e3",
   "text": "The central bank was there. The national cyber agency was there. Banks were there.",
   "seed": 1
@@ -65,6 +70,11 @@
   "seed": 1
  },
  {
+  "id": "h2b",
+  "text": "By then, police had questioned more than sixteen people.",
+  "seed": 1
+ },
+ {
   "id": "h3",
   "text": "Police allege they used about thirteen million rupees of the stolen money.",
   "seed": 1
@@ -112,6 +122,11 @@
  {
   "id": "f3",
   "text": "Four arrests, on the cash side. The door itself, still a mystery.",
+  "seed": 1
+ },
+ {
+  "id": "f3b",
+  "text": "And the people who actually broke in? No names. No faces. No arrests.",
   "seed": 1
  },
  {

@@ -54,6 +54,12 @@
   "text": "1 \u00b7 A DOOR WITH TWO KEYS"
  },
  {
+  "id": "a0",
+  "kind": "vo",
+  "text": "Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state.",
+  "src": "S12"
+ },
+ {
   "id": "a1",
   "kind": "vo",
   "text": "Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.",
@@ -246,6 +252,12 @@
   "src": "S2"
  },
  {
+  "id": "k8b",
+  "kind": "vo",
+  "text": "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.",
+  "src": "S2"
+ },
+ {
   "id": "k9",
   "kind": "vo",
   "text": "The roads fund was refilled too. About eight hundred and sixty million rupees, put back by the bank.",
@@ -309,6 +321,12 @@
   "id": "d6",
   "kind": "vo",
   "text": "Pune's police commissioner says about five hundred and ten million rupees was taken out in cash. More than half of everything.",
+  "src": "S4"
+ },
+ {
+  "id": "d6b",
+  "kind": "vo",
+  "text": "And once cash leaves a branch, following it gets much harder.",
   "src": "S4"
  },
  {
@@ -456,6 +474,12 @@
   "src": "S7"
  },
  {
+  "id": "h2b",
+  "kind": "vo",
+  "text": "By then, police had questioned more than sixteen people.",
+  "src": "S7"
+ },
+ {
   "id": "h3",
   "kind": "vo",
   "text": "Police allege they used about thirteen million rupees of the stolen money.",
@@ -519,6 +543,12 @@
   "id": "f3",
   "kind": "vo",
   "text": "Four arrests, on the cash side. The door itself, still a mystery.",
+  "src": "S7, S8"
+ },
+ {
+  "id": "f3b",
+  "kind": "vo",
+  "text": "And the people who actually broke in? No names. No faces. No arrests.",
   "src": "S7, S8"
  },
  {

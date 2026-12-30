@@ -1,6 +1,6 @@
 # Ep. 017 — The Bank of Maharashtra Cyber Heist: Where Did the Money Go?
 
-Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
+Script v1, 87 lines, 1358 words. Facts: research/ep017-facts.md.
 
 - `t1` On the seventeenth of December, a company in the Indian city of Pune got a text message from its bank.  _[S3]_
 - `t2` Four hundred and fifty thousand rupees had just left its account. Nobody at the company had sent it.  _[S3]_
@@ -15,6 +15,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 
 **[CARD 1.8s] 1 · A DOOR WITH TWO KEYS**
 
+- `a0` Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state.  _[S12]_
 - `a1` Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.  _[S3]_
 - `a2` At Bank of Maharashtra, that service is called Maha Pay.  _[S3]_
 - `a3` And because a single upload can move millions, it's protected like a door with two keys.  _[S1]_
@@ -51,6 +52,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 - `k6` That first filing didn't say how much was gone. It said the impact was not expected to be material.  _[S1]_
 - `k7` The next trading day, the bank's shares fell about six per cent.  _[S9]_
 - `k8` On the twentieth, the cricket board put out its own statement. The bank had put every rupee back. The board had lost nothing.  _[S2]_
+- `k8b` The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.  _[S2]_
 - `k9` The roads fund was refilled too. About eight hundred and sixty million rupees, put back by the bank.  _[S3]_
 - `k10` So the customers were made whole. Which means the money that's missing now is the bank's.  _[S3]_
 - `k11` And that money was already moving.  _[S4]_
@@ -64,6 +66,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 - `d4b` The first six people police detained had, police say, received more than a hundred million rupees between them.  _[S4]_
 - `d5` But a lot of the money didn't stay digital for long.  _[S4]_
 - `d6` Pune's police commissioner says about five hundred and ten million rupees was taken out in cash. More than half of everything.  _[S4]_
+- `d6b` And once cash leaves a branch, following it gets much harder.  _[S4]_
 - `d7` Across thirteen states. Maharashtra. Kerala. Karnataka. Delhi. Gujarat.  _[S4]_
 - `d8` Cash machines have daily limits. So most of it, around four hundred and fifty million, came out over the counter, with cheques and withdrawal slips.  _[S4]_
 - `d9` Ordinary branches. Ordinary forms. Real names on real accounts.  _[S4, S7]_
@@ -92,6 +95,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 
 - `h1` Pune police put two hundred people on the case.  _[S1]_
 - `h2` On the twenty-seventh of December, they made the first arrests. A couple, picked up in Pune.  _[S7]_
+- `h2b` By then, police had questioned more than sixteen people.  _[S7]_
 - `h3` Police allege they used about thirteen million rupees of the stolen money.  _[S7]_
 - `h4` And they allege the couple found bank accounts through middlemen, by offering the owners a commission, dressed up as an investment.  _[S7]_
 - `h5` The next day, two more. Two men from Barmer, in Rajasthan, accused of making cash withdrawals.  _[S8]_
@@ -105,6 +109,7 @@ Script v1, 82 lines, 1283 words. Facts: research/ep017-facts.md.
 - `f1` So, as of the end of December. Nine hundred and twenty-five million rupees out, in four days.  _[S1]_
 - `f2` Every customer refunded, by the bank. More than half of the money gone in cash. About a quarter frozen.  _[S2, S3, S4]_
 - `f3` Four arrests, on the cash side. The door itself, still a mystery.  _[S7, S8]_
+- `f3b` And the people who actually broke in? No names. No faces. No arrests.  _[S7, S8]_
 - `f4` And if anyone offers you money to use your bank account, now you know what it's for.  _[S7]_
 - `f5` It all started with one text message, about four hundred and fifty thousand rupees, that one company refused to ignore.  _[S3]_
 - `f6` This is Siphon Files. Every claim in this video is sourced in the description.

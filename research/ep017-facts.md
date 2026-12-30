@@ -17,6 +17,8 @@ Data-limită a informației: **30 decembrie 2026**. Ancheta e în curs; nimeni n
 
 - **S11** Hindustan Times, 15 și 17 aug 2018 — Cosmos Bank (Pune): ~₹94,42 crore pe 11 și 13 aug 2018; malware pe serverul switch-ului ATM, carduri clonate, retrageri neautorizate + un transfer SWIFT; președintele băncii, Milind Kale: atacatori din 22 de țări.
 
+- **S12** Bank of Maharashtra (Wikipedia, site-ul băncii): fondată pe 16 sep 1935, sediul în Pune (Lokmangal, Shivajinagar), naționalizată în iulie 1969, bancă de stat.
+
 ## Conversii (doar pentru publicul internațional)
 - ₹92,54 crore ≈ **$10 milioane** (Clash Report: $9,95M); ₹51 crore ≈ $5,5M. 1 crore = 10 milioane de rupii; 1 lakh = 100.000.
 

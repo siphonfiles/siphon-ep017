@@ -45,6 +45,11 @@
   "seed": 1
  },
  {
+  "id": "k8b",
+  "text": "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.",
+  "seed": 1
+ },
+ {
   "id": "k9",
   "text": "The roads fund was refilled too. About eight hundred and sixty million rupees, put back by the bank.",
   "seed": 1
@@ -95,6 +100,11 @@
   "seed": 1
  },
  {
+  "id": "d6b",
+  "text": "And once cash leaves a branch, following it gets much harder.",
+  "seed": 1
+ },
+ {
   "id": "d7",
   "text": "Across thirteen states. Maharashtra. Kerala. Karnataka. Delhi. Gujarat.",
   "seed": 1
@@ -132,11 +142,6 @@
  {
   "id": "e1b",
   "text": "On the fourth of December, ten days before the first transfer, the governor of India's central bank had warned in public about cyber threats to banks.",
-  "seed": 1
- },
- {
-  "id": "e2",
-  "text": "On the nineteenth of November, almost a month before the attack, India's deputy national security adviser chaired a meeting on cyber threats to banks.",
   "seed": 1
  }
 ]

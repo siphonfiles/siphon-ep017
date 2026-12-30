@@ -4,7 +4,7 @@ Writes:
   sound/ep017/ep017_vo.json      Thomas (narration, off screen) -> tts-lines.yml
   sound/ep017/ep017_beats.json   full order: vo + cards
   episodes/016-gelsenkirchen.md  readable script
-Facts: research/ep017-facts.md (S1-S11). Information date: 30 December 2026.
+Facts: research/ep017-facts.md (S1-S12). Information date: 30 December 2026.
 Investigation open, nobody convicted: no arrested person named, method = "police say / allegedly", no claim about who the hackers are.
 No presenter intro, no mention of AI in the video.
 """
@@ -33,6 +33,7 @@ card("c0", 2.4, "WHERE DID THE MONEY GO?")
 
 # ------------------------------------------------------------------ act 1: two keys
 card("c1", 1.8, "1 · A DOOR WITH TWO KEYS")
+vo("a0", "Bank of Maharashtra has been around since 1935. Its head office is in Pune, and it's owned by the Indian state.", "S12")
 vo("a1", "Big companies and government departments don't pay people one at a time. They upload a whole list, and the bank sends it.", "S3")
 vo("a2", "At Bank of Maharashtra, that service is called Maha Pay.", "S3")
 vo("a3", "And because a single upload can move millions, it's protected like a door with two keys.", "S1")
@@ -69,6 +70,7 @@ vo("k5", "On the eighteenth, the bank went to the police. On the nineteenth, it 
 vo("k6", "That first filing didn't say how much was gone. It said the impact was not expected to be material.", "S1")
 vo("k7", "The next trading day, the bank's shares fell about six per cent.", "S9")
 vo("k8", "On the twentieth, the cricket board put out its own statement. The bank had put every rupee back. The board had lost nothing.", "S2")
+vo("k8b", "The board added that the attack had hit the bank's systems, not its own controls, which need two people to sign.", "S2")
 vo("k9", "The roads fund was refilled too. About eight hundred and sixty million rupees, put back by the bank.", "S3")
 vo("k10", "So the customers were made whole. Which means the money that's missing now is the bank's.", "S3")
 vo("k11", "And that money was already moving.", "S4")
@@ -82,6 +84,7 @@ vo("d4", "Investigators have now flagged more than seventy-one thousand accounts
 vo("d4b", "The first six people police detained had, police say, received more than a hundred million rupees between them.", "S4")
 vo("d5", "But a lot of the money didn't stay digital for long.", "S4")
 vo("d6", "Pune's police commissioner says about five hundred and ten million rupees was taken out in cash. More than half of everything.", "S4")
+vo("d6b", "And once cash leaves a branch, following it gets much harder.", "S4")
 vo("d7", "Across thirteen states. Maharashtra. Kerala. Karnataka. Delhi. Gujarat.", "S4")
 vo("d8", "Cash machines have daily limits. So most of it, around four hundred and fifty million, came out over the counter, with cheques and withdrawal slips.", "S4")
 vo("d9", "Ordinary branches. Ordinary forms. Real names on real accounts.", "S4, S7")
@@ -110,6 +113,7 @@ vo("e13", "Eight years later, almost the same amount. A different door.", "S1, S
 card("c6", 1.8, "6 · THE HUNT")
 vo("h1", "Pune police put two hundred people on the case.", "S1")
 vo("h2", "On the twenty-seventh of December, they made the first arrests. A couple, picked up in Pune.", "S7")
+vo("h2b", "By then, police had questioned more than sixteen people.", "S7")
 vo("h3", "Police allege they used about thirteen million rupees of the stolen money.", "S7")
 vo("h4", "And they allege the couple found bank accounts through middlemen, by offering the owners a commission, dressed up as an investment.", "S7")
 vo("h5", "The next day, two more. Two men from Barmer, in Rajasthan, accused of making cash withdrawals.", "S8")
@@ -123,6 +127,7 @@ card("c7a", 2.4, "STATUS · 30 DECEMBER 2026")
 vo("f1", "So, as of the end of December. Nine hundred and twenty-five million rupees out, in four days.", "S1")
 vo("f2", "Every customer refunded, by the bank. More than half of the money gone in cash. About a quarter frozen.", "S2, S3, S4")
 vo("f3", "Four arrests, on the cash side. The door itself, still a mystery.", "S7, S8")
+vo("f3b", "And the people who actually broke in? No names. No faces. No arrests.", "S7, S8")
 vo("f4", "And if anyone offers you money to use your bank account, now you know what it's for.", "S7")
 vo("f5", "It all started with one text message, about four hundred and fifty thousand rupees, that one company refused to ignore.", "S3")
 vo("f6", "This is Siphon Files. Every claim in this video is sourced in the description.", None)
